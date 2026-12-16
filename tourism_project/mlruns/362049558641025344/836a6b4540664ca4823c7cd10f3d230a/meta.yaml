@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/836a6b4540664ca4823c7cd10f3d230a/artifacts
+end_time: 1797460055634
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 836a6b4540664ca4823c7cd10f3d230a
+run_name: gifted-fly-677
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460054765
+status: 3
+tags: []
+user_id: root
