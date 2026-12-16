@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/f60af89a9e474c7a9a47345ce7e67df0/artifacts
+end_time: 1797459860736
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: f60af89a9e474c7a9a47345ce7e67df0
+run_name: burly-foal-98
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459860104
+status: 3
+tags: []
+user_id: root
