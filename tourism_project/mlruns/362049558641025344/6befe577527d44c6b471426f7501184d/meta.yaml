@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/6befe577527d44c6b471426f7501184d/artifacts
+end_time: 1797459862333
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 6befe577527d44c6b471426f7501184d
+run_name: calm-loon-60
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459861698
+status: 3
+tags: []
+user_id: root
