@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/86b713765e98472eb5cdf563d2e43b8a/artifacts
+end_time: 1797459837428
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 86b713765e98472eb5cdf563d2e43b8a
+run_name: unruly-rook-179
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459836788
+status: 3
+tags: []
+user_id: root
