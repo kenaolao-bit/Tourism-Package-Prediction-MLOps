@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/f30937959f9242b498c6caa19c2dab50/artifacts
+end_time: 1797459835804
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: f30937959f9242b498c6caa19c2dab50
+run_name: bright-ox-962
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459835175
+status: 3
+tags: []
+user_id: root
