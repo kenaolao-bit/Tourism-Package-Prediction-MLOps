@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/78a6a6ed531f407986913347aa92901f/artifacts
+end_time: 1797459859129
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 78a6a6ed531f407986913347aa92901f
+run_name: marvelous-chimp-710
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459858458
+status: 3
+tags: []
+user_id: root
