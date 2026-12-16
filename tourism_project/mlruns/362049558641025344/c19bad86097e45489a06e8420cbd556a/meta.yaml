@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/c19bad86097e45489a06e8420cbd556a/artifacts
+end_time: 1797460058727
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: c19bad86097e45489a06e8420cbd556a
+run_name: receptive-skink-347
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460057853
+status: 3
+tags: []
+user_id: root
