@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/f78a25fe6c3a455bafbcb2e62be01c1b/artifacts
+end_time: 1797460060879
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: f78a25fe6c3a455bafbcb2e62be01c1b
+run_name: casual-loon-635
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460059970
+status: 3
+tags: []
+user_id: root
