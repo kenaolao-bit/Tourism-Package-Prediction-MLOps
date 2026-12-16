@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/2c7c0eb7081a4b61ab6315ce372049d7/artifacts
+end_time: 1797460092618
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 2c7c0eb7081a4b61ab6315ce372049d7
+run_name: unruly-smelt-666
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460091742
+status: 3
+tags: []
+user_id: root
