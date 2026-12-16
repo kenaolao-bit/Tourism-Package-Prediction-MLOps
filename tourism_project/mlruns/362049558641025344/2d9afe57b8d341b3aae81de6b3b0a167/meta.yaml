@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/2d9afe57b8d341b3aae81de6b3b0a167/artifacts
+end_time: 1797459817150
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 2d9afe57b8d341b3aae81de6b3b0a167
+run_name: debonair-robin-894
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459816487
+status: 3
+tags: []
+user_id: root
