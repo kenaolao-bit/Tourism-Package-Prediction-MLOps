@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/e8c2fc7511ae4d12a7b9164fed73e12b/artifacts
+end_time: 1797459828473
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: e8c2fc7511ae4d12a7b9164fed73e12b
+run_name: classy-owl-703
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459827834
+status: 3
+tags: []
+user_id: root
