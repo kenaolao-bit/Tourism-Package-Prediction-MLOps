@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/5d6952c3527a4f53ab1d5866f6b03566/artifacts
+end_time: 1797460093653
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 5d6952c3527a4f53ab1d5866f6b03566
+run_name: bright-fish-759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460092776
+status: 3
+tags: []
+user_id: root
