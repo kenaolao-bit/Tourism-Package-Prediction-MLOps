@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/44120c2810834ffea06ee8b8b818cf63/artifacts
+end_time: 1797460105194
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 44120c2810834ffea06ee8b8b818cf63
+run_name: bittersweet-hawk-697
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460104309
+status: 3
+tags: []
+user_id: root
