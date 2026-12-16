@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/b19d44672ebb4ab59a9e662b4d13c8f1/artifacts
+end_time: 1797459842386
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: b19d44672ebb4ab59a9e662b4d13c8f1
+run_name: peaceful-skink-19
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459841754
+status: 3
+tags: []
+user_id: root
