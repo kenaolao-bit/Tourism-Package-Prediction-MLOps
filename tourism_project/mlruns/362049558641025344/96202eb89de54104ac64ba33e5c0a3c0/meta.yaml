@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/96202eb89de54104ac64ba33e5c0a3c0/artifacts
+end_time: 1797460112569
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 96202eb89de54104ac64ba33e5c0a3c0
+run_name: puzzled-flea-392
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460111673
+status: 3
+tags: []
+user_id: root
