@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/dd90cf8fccd0494a8c7505bf12d200a8/artifacts
+end_time: 1797460083045
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: dd90cf8fccd0494a8c7505bf12d200a8
+run_name: calm-boar-446
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460082172
+status: 3
+tags: []
+user_id: root
