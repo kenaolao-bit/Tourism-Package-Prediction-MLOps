@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/d784a915afc1461eb9e34fd72ae52747/artifacts
+end_time: 1797460059798
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: d784a915afc1461eb9e34fd72ae52747
+run_name: calm-trout-116
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460058892
+status: 3
+tags: []
+user_id: root
