@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/4e4cb9f4aeb34f94ab24a97e366016e6/artifacts
+end_time: 1797459850973
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 4e4cb9f4aeb34f94ab24a97e366016e6
+run_name: selective-crow-554
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459850339
+status: 3
+tags: []
+user_id: root
