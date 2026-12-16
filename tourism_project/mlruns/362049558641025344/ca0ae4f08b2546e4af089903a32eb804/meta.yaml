@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/ca0ae4f08b2546e4af089903a32eb804/artifacts
+end_time: 1797459826876
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: ca0ae4f08b2546e4af089903a32eb804
+run_name: salty-shrike-780
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459826245
+status: 3
+tags: []
+user_id: root
