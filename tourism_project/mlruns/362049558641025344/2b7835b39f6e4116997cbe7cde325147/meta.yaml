@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/2b7835b39f6e4116997cbe7cde325147/artifacts
+end_time: 1797459826086
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 2b7835b39f6e4116997cbe7cde325147
+run_name: bright-rat-82
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459825458
+status: 3
+tags: []
+user_id: root
