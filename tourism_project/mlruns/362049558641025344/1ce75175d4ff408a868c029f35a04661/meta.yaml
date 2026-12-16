@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/1ce75175d4ff408a868c029f35a04661/artifacts
+end_time: 1797459830944
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 1ce75175d4ff408a868c029f35a04661
+run_name: trusting-yak-583
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459830260
+status: 3
+tags: []
+user_id: root
