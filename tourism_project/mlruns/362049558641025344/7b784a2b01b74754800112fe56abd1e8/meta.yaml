@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/7b784a2b01b74754800112fe56abd1e8/artifacts
+end_time: 1797460066180
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 7b784a2b01b74754800112fe56abd1e8
+run_name: treasured-stoat-35
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460065307
+status: 3
+tags: []
+user_id: root
