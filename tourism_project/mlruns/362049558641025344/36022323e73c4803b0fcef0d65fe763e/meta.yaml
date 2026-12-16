@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/36022323e73c4803b0fcef0d65fe763e/artifacts
+end_time: 1797460064102
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 36022323e73c4803b0fcef0d65fe763e
+run_name: powerful-mouse-147
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460063226
+status: 3
+tags: []
+user_id: root
