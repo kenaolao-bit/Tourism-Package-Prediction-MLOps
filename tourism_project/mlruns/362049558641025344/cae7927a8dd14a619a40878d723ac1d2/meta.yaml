@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/cae7927a8dd14a619a40878d723ac1d2/artifacts
+end_time: 1797460097782
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: cae7927a8dd14a619a40878d723ac1d2
+run_name: worried-moose-905
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460096901
+status: 3
+tags: []
+user_id: root
