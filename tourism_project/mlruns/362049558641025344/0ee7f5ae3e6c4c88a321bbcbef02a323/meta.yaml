@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/0ee7f5ae3e6c4c88a321bbcbef02a323/artifacts
+end_time: 1797459846888
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 0ee7f5ae3e6c4c88a321bbcbef02a323
+run_name: able-horse-136
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459846163
+status: 3
+tags: []
+user_id: root
