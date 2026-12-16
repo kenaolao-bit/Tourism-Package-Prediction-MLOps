@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/b61f7fa993c744e3be847affb208b314/artifacts
+end_time: 1797460052556
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: b61f7fa993c744e3be847affb208b314
+run_name: flawless-sheep-842
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460051698
+status: 3
+tags: []
+user_id: root
