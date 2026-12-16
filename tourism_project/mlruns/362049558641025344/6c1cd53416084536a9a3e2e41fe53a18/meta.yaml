@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/6c1cd53416084536a9a3e2e41fe53a18/artifacts
+end_time: 1797460090557
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 6c1cd53416084536a9a3e2e41fe53a18
+run_name: treasured-bear-712
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460089686
+status: 3
+tags: []
+user_id: root
