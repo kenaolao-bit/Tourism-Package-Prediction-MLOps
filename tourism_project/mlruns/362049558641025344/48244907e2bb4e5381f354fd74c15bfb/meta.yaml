@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/48244907e2bb4e5381f354fd74c15bfb/artifacts
+end_time: 1797459834219
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 48244907e2bb4e5381f354fd74c15bfb
+run_name: rebellious-snake-865
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459833592
+status: 3
+tags: []
+user_id: root
