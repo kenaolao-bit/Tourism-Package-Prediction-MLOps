@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/215a3809421844a9ade254db32e28a3d/artifacts
+end_time: 1797460050519
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 215a3809421844a9ade254db32e28a3d
+run_name: casual-shrew-704
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460049661
+status: 3
+tags: []
+user_id: root
