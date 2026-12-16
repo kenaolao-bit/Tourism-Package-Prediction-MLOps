@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/307578e3a8664166a2c91302557f986b/artifacts
+end_time: 1797460110472
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 307578e3a8664166a2c91302557f986b
+run_name: big-fox-689
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460109601
+status: 3
+tags: []
+user_id: root
