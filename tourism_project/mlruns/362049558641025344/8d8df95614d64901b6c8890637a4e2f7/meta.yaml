@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/8d8df95614d64901b6c8890637a4e2f7/artifacts
+end_time: 1797460084084
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 8d8df95614d64901b6c8890637a4e2f7
+run_name: adventurous-fawn-879
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460083203
+status: 3
+tags: []
+user_id: root
