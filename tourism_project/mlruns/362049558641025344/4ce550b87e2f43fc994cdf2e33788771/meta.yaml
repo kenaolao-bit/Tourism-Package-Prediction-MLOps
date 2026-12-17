@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/4ce550b87e2f43fc994cdf2e33788771/artifacts
+end_time: 1797459839807
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 4ce550b87e2f43fc994cdf2e33788771
+run_name: magnificent-owl-258
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459839172
+status: 3
+tags: []
+user_id: root
