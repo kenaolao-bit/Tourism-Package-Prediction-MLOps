@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/05efd40454f34edd91bb72b31027e7f4/artifacts
+end_time: 1797459858279
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 05efd40454f34edd91bb72b31027e7f4
+run_name: classy-carp-505
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459857612
+status: 3
+tags: []
+user_id: root
