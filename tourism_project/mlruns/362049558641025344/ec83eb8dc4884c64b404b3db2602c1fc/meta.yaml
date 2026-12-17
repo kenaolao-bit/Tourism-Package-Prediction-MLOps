@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/ec83eb8dc4884c64b404b3db2602c1fc/artifacts
+end_time: 1797460072442
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: ec83eb8dc4884c64b404b3db2602c1fc
+run_name: honorable-wasp-645
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460071573
+status: 3
+tags: []
+user_id: root
