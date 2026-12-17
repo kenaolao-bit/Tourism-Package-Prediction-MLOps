@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/d0fda2cc0a6c4706ab6cad879bb65a42/artifacts
+end_time: 1797460115673
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: d0fda2cc0a6c4706ab6cad879bb65a42
+run_name: Tourism_Model_Building
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459992450
+status: 3
+tags: []
+user_id: root
