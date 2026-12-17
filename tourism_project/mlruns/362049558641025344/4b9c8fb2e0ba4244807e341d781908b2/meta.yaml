@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/4b9c8fb2e0ba4244807e341d781908b2/artifacts
+end_time: 1797459861539
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 4b9c8fb2e0ba4244807e341d781908b2
+run_name: crawling-trout-23
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459860895
+status: 3
+tags: []
+user_id: root
