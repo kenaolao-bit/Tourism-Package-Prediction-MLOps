@@ -5,7 +5,6 @@ on:
     branches:
       - main  # Automatically triggers on push to the main branch
       paths:
-      - '.github/workflows/pipeline.yml'
       - 'tourism_project/data/tourism.csv'
       - 'tourism_project/model_building/**/*.py'
       - 'tourism_project/deployment/requirements.txt'
