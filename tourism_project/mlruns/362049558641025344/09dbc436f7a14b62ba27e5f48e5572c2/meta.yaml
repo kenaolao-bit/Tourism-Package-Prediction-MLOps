@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/09dbc436f7a14b62ba27e5f48e5572c2/artifacts
+end_time: 1797459839013
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 09dbc436f7a14b62ba27e5f48e5572c2
+run_name: victorious-midge-893
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459838384
+status: 3
+tags: []
+user_id: root
