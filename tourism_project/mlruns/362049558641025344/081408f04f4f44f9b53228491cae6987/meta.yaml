@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/081408f04f4f44f9b53228491cae6987/artifacts
+end_time: 1797459844035
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 081408f04f4f44f9b53228491cae6987
+run_name: luxuriant-yak-729
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459843351
+status: 3
+tags: []
+user_id: root
