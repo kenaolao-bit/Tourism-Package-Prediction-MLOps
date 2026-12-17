@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/bd7936a876cb45b88c75824b4168c29b/artifacts
+end_time: 1797460107269
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: bd7936a876cb45b88c75824b4168c29b
+run_name: rare-fly-746
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460106389
+status: 3
+tags: []
+user_id: root
