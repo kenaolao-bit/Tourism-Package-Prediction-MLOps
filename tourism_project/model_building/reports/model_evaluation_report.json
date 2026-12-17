@@ -1,0 +1,34 @@
+{
+    "model": "XGBoost",
+    "selection_metric": "F1",
+    "cross_validation_folds": 5,
+    "classification_threshold": 0.45,
+    "best_parameters": {
+        "xgbclassifier__colsample_bylevel": 1.0,
+        "xgbclassifier__colsample_bytree": 1.0,
+        "xgbclassifier__learning_rate": 0.1,
+        "xgbclassifier__max_depth": 5,
+        "xgbclassifier__n_estimators": 200,
+        "xgbclassifier__reg_lambda": 1
+    },
+    "best_cv_f1": 0.7635969317663622,
+    "training_metrics": {
+        "accuracy": 0.9827377347062386,
+        "precision": 0.9204052098408104,
+        "recall": 0.9968652037617555,
+        "f1": 0.9571106094808126,
+        "roc_auc": 0.9993916330123227,
+        "pr_auc": 0.9974110994439432
+    },
+    "testing_metrics": {
+        "accuracy": 0.9092009685230025,
+        "precision": 0.75,
+        "recall": 0.7924528301886793,
+        "f1": 0.7706422018348624,
+        "roc_auc": 0.9447163210847407,
+        "pr_auc": 0.8496561131266229
+    },
+    "training_observations": 3302,
+    "testing_observations": 826,
+    "predictive_features": 18
+}
