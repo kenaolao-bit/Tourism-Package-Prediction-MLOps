@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/49e9250195374a658dc58670883f596f/artifacts
+end_time: 1797459853369
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 49e9250195374a658dc58670883f596f
+run_name: bold-crane-830
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459852724
+status: 3
+tags: []
+user_id: root
