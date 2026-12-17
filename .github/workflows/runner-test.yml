@@ -1,0 +1,11 @@
+name: Runner Diagnostic Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-runner:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify GitHub Runner
+        run: echo "GitHub Actions runner is working!"
