@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/4883d1fca8c749149108eac0d6f1c8de/artifacts
+end_time: 1797459830088
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 4883d1fca8c749149108eac0d6f1c8de
+run_name: handsome-owl-323
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459829439
+status: 3
+tags: []
+user_id: root
