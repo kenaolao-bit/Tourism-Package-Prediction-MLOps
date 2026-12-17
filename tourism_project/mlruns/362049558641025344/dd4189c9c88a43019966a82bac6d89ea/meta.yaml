@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/dd4189c9c88a43019966a82bac6d89ea/artifacts
+end_time: 1797459863916
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: dd4189c9c88a43019966a82bac6d89ea
+run_name: kindly-kit-678
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459863281
+status: 3
+tags: []
+user_id: root
