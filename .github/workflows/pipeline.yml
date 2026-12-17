@@ -117,6 +117,8 @@ jobs:
 
           git commit -m "Add trained model [skip ci]"
 
+          git stash push --include-untracked -m "Temporary training artifacts"
+
           git fetch origin main
           git rebase origin/main
 
