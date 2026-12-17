@@ -1,7 +1,7 @@
 {
     "dataset": "tourism.csv",
     "total_observations": 4128,
-    "number_of_features": 19,
+    "number_of_features": 18,
     "target": "ProdTaken",
     "test_size": 0.2,
     "random_state": 42,
