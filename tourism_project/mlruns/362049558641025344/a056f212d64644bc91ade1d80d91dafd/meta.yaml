@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/a056f212d64644bc91ade1d80d91dafd/artifacts
+end_time: 1797460070392
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: a056f212d64644bc91ade1d80d91dafd
+run_name: adventurous-swan-303
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797460069521
+status: 3
+tags: []
+user_id: root
