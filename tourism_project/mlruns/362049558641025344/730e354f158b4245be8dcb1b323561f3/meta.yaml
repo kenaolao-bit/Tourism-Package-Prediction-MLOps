@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/730e354f158b4245be8dcb1b323561f3/artifacts
+end_time: 1797459824509
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 730e354f158b4245be8dcb1b323561f3
+run_name: rebellious-crane-967
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459823878
+status: 3
+tags: []
+user_id: root
