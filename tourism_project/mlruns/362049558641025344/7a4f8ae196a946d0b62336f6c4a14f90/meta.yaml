@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/7a4f8ae196a946d0b62336f6c4a14f90/artifacts
+end_time: 1797459829278
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 7a4f8ae196a946d0b62336f6c4a14f90
+run_name: painted-shoat-71
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459828632
+status: 3
+tags: []
+user_id: root
