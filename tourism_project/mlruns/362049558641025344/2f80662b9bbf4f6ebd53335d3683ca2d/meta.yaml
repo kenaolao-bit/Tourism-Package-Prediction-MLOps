@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/2f80662b9bbf4f6ebd53335d3683ca2d/artifacts
+end_time: 1797459852560
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 2f80662b9bbf4f6ebd53335d3683ca2d
+run_name: clumsy-crab-284
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459851925
+status: 3
+tags: []
+user_id: root
