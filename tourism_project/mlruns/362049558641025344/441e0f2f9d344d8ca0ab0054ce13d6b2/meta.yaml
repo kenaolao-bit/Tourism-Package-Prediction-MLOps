@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/441e0f2f9d344d8ca0ab0054ce13d6b2/artifacts
+end_time: 1797459863122
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 441e0f2f9d344d8ca0ab0054ce13d6b2
+run_name: wistful-zebra-390
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459862492
+status: 3
+tags: []
+user_id: root
