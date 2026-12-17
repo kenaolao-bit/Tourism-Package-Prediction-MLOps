@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/362049558641025344/28c15c2bd7b44e1c88225ae8dea0aaeb/artifacts
+end_time: 1797459819662
+entry_point_name: ''
+experiment_id: '362049558641025344'
+lifecycle_stage: active
+run_id: 28c15c2bd7b44e1c88225ae8dea0aaeb
+run_name: rare-shrimp-99
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797459818981
+status: 3
+tags: []
+user_id: root
